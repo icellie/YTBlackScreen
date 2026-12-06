@@ -1,1 +1,5 @@
+<resources>
+    <string name="app_name">YT Black Screen</string>
+    <string name="accessibility_service_desc">Отслеживает окончание видео в YouTube для автоматической остановки воспроизведения и блокировки экрана.</string>
+</resources>
 
