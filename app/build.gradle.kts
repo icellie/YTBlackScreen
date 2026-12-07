@@ -7,9 +7,17 @@ android {
     namespace = "com.example.ytblackscreen"
     compileSdk = 34
 
+    sourceSets {
+        getByName("main") {
+            manifest.srcFile("src/main/res/values/app/src/main/AndroidManifest.xml")
+            java.srcDirs("src/main/res/values/app/src/main/app/src/main/res/xml/app/src/main/java")
+            res.srcDirs("src/main/res/values/app/src/main/app/src/main/res")
+        }
+    }
+
     defaultConfig {
         applicationId = "com.example.ytblackscreen"
-        minSdk = 24 // Поддержка TileService (Android 7.0+)
+        minSdk = 24
         targetSdk = 34
         versionCode = 1
         versionName = "1.0"
@@ -38,4 +46,3 @@ dependencies {
     implementation("androidx.appcompat:appcompat:1.6.1")
     implementation("com.google.android.material:material:1.11.0")
 }
-
